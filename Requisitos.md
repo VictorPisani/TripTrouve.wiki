@@ -4,6 +4,7 @@
 > - US001 - Como um cliente que está planejando uma viagem gostaria de realizar o pagamento do pacote de viagem de forma rápida e segura.
 > - US002 - Eu como Contribuinte quero poder editar meus pacotes de viagens para poder atualizar os usuários do estado que se encontra o pacote.
 > - US003 - Eu como Usuário quero um chat para poder retirar minhas dúvidas a qualquer minuto.
+> - US013 - Eu como usuário do TripTrouve gostaria de ter uma interface rápida e intuitiva, facilitando a escolha do meu destino.
 
 ### Should Have:
 > - US004 - Como uma gerente de projetos, desejo poder aplicar filtros avançados à minha pesquisa de pacotes de viagens para refinar os resultados. 
@@ -11,11 +12,14 @@
 > - US006 - Eu como usuário do TripTrouve gostaria que o aplicativo tivesse uma função de comparação dos preços para pousadas, companhias aéreas, pontos turísticos.
 > - US007 - Eu como Cliente quero promoções nos pacotes de viagens para pagar menos viajando.
 > - US008 - Eu como Usuário quero poder ver relatos de outros clientes para poder me dar segurança na compra.
+> - US014 - Eu como analista de desempenho, quero um espaço dedicado aos feedbacks dos usuários, tornando as possíveis atualizações mais eficientes. 
+> - US015 - Eu como usuário, gostaria de um SAC humanizado, facilitando a compreensão e ajudando na resolução do problema de forma mais prática. 
 
 ### Could Have:
 > - US009 - Como empreendedor, gostaria de receber avaliações sobre os pacotes de viagens com base em minhas preferências.
 > - US010 - Eu como usuário do TripTrouve gostaria de ver mais opções de atividades e atrações turísticas para serem reservadas através do aplicativo para ter minha viajem planejada com mais detalhes.
 > - US011 - Eu como usuário do TripTrouve gostaria de uma opção de organizar uma viajem com dois orçamentos diferentes simultâneos para saber quais pontos eu deixaria de visitar com um orçamento mais baixo.
+> - US016 - Eu como Usuário do TripTrouve, gostaria de notificações de propostas, baseadas nos meus filtros e buscas feitas na plataforma.
 
 ### Would Have:
 > - US012 Como um desenvolvedor, desejo poder utilizar um assistente virtual ao meu dispor de maneira interativa, para me ajudar a quando eu precisar.
@@ -180,6 +184,59 @@
 | Pós-condição: | O usuário tem acesso a relatos de outros clientes, o que contribui para uma decisão mais segura e informada ao escolher um pacote de viagem. |
 | Efeitos colaterais: | Nenhum. |
 
+| RQF - 13 | Interface Rápida e Intuitiva |
+|-|-|
+| Função: | Desenvolver uma interface rápida e intuitiva para facilitar a escolha do destino pelos usuários do TripTrouve. |
+| Descrição: | Esta função visa proporcionar aos usuários uma experiência de navegação fluida e intuitiva, permitindo que eles escolham seu destino de forma eficiente e sem complicações. |
+| Entradas: | Interação dos usuários com a interface do aplicativo ou site. |
+| Origem: | Usuário do TripTrouve. |
+| Saídas: | Interface do aplicativo ou site otimizada para rápida navegação e fácil compreensão. |
+| Destino: | Página inicial e páginas de pesquisa de destinos do TripTrouve. |
+| Ação: | O sistema desenvolve uma interface de usuário que prioriza a rapidez e a facilidade de uso, garantindo que os usuários possam navegar pelo aplicativo ou site de forma intuitiva e eficiente. |
+| Pré-condição: | Usuário acessa o TripTrouve em um dispositivo compatível. |
+| Pós-condição: | Os usuários experimentam uma interface rápida e intuitiva que simplifica o processo de escolha do destino, melhorando sua experiência geral. |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 14 | Espaço para Feedback dos Usuários |
+|-|-|
+| Função: | Implementar um espaço dedicado para os feedbacks dos usuários, visando tornar as possíveis atualizações mais eficientes. |
+| Descrição: | Esta função oferece aos usuários um espaço específico dentro do aplicativo ou site para fornecerem feedbacks sobre sua experiência, permitindo que a equipe de desenvolvimento colete informações valiosas para melhorar o sistema. |
+| Entradas: | Feedbacks e comentários dos usuários sobre o aplicativo ou site. |
+| Origem: | Usuário. |
+| Saídas: | Registro e análise dos feedbacks dos usuários. |
+| Destino: | Equipe de desenvolvimento ou departamento responsável pelo gerenciamento de feedbacks. |
+| Ação: | O sistema disponibiliza um espaço designado onde os usuários podem fornecer feedbacks e comentários sobre sua experiência com o aplicativo ou site, facilitando a coleta e análise dessas informações pela equipe responsável. |
+| Pré-condição: | Usuário autenticado e navegando no aplicativo ou site. |
+| Pós-condição: | A equipe de desenvolvimento recebe feedbacks dos usuários, que são utilizados para identificar áreas de melhoria e orientar as atualizações futuras do sistema, visando uma experiência ainda melhor para os usuários. |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 15 | SAC Humanizado |
+|-|-|
+| Função: | Implementar um SAC (Serviço de Atendimento ao Cliente) humanizado, visando facilitar a compreensão e ajudar na resolução de problemas de forma prática. |
+| Descrição: | Esta função oferece aos usuários um serviço de atendimento ao cliente que prioriza a empatia, a compreensão e a resolução eficiente de problemas, proporcionando uma experiência mais positiva e satisfatória. |
+| Entradas: | Consultas, reclamações e solicitações dos usuários. |
+| Origem: | Usuário. |
+| Saídas: | Respostas e soluções para as consultas, reclamações e solicitações dos usuários. |
+| Destino: | Equipe de atendimento ao cliente ou departamento responsável pelo SAC. |
+| Ação: | O sistema disponibiliza um serviço de atendimento ao cliente que conta com agentes treinados para oferecer um atendimento humanizado, compreendendo as necessidades dos usuários e buscando resolver seus problemas de forma prática e eficiente. |
+| Pré-condição: | Usuário acessa o canal de atendimento ao cliente do aplicativo, site ou outro meio de comunicação. |
+| Pós-condição: | O usuário recebe respostas e soluções para suas consultas, reclamações ou solicitações de forma satisfatória e humanizada, melhorando sua experiência geral com o serviço. |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 16 | Notificações de Propostas Personalizadas |
+|-|-|
+| Função: | Implementar notificações de propostas personalizadas com base nos filtros e buscas feitas pelos usuários na plataforma do TripTrouve. |
+| Descrição: | Esta função permite que os usuários recebam notificações sobre propostas de viagens personalizadas que atendam aos seus critérios de busca e filtros, oferecendo uma experiência mais relevante e conveniente. |
+| Entradas: | Filtros e critérios de busca dos usuários, dados das propostas disponíveis. |
+| Origem: | Sistema do TripTrouve. |
+| Saídas: | Notificações de propostas personalizadas enviadas aos usuários. |
+| Destino: | Dispositivos dos usuários (por exemplo: aplicativo móvel, e-mail). |
+| Ação: | O sistema monitora as buscas e filtros realizados pelos usuários na plataforma e envia notificações automáticas quando novas propostas de viagem que correspondem aos critérios são encontradas. |
+| Pré-condição: | Usuário autenticado e com filtros de busca definidos na plataforma. |
+| Pós-condição: | Os usuários recebem notificações de propostas personalizadas que atendem às suas preferências, possibilitando a descoberta de novas opções de viagem de forma conveniente. |
+| Efeitos colaterais: | Nenhum. |
+
+
 ## Requisitos não-funcionais:
 > - RQNF-01 - Desempenho otimizado, garantindo tempos de carregamento rápidos e resposta ágil mesmo em períodos de alta demanda, como durante promoções ou períodos de férias. [Velocidade]
 > - RQNF-02 - Segurança robusta, incluindo criptografia de dados sensíveis dos usuários, conformidade com padrões de segurança da indústria e proteção contra fraudes. [Robustez]
@@ -195,29 +252,37 @@
 
 ## Matriz de rastreabilidade
 
-| | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 |
-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-| RQF-01 |X| | | | | | | | | | | |
-| RQF-02 | | | |X| | | | | | | | |
-| RQF-03 | | | | |X| | | | | | | |
-| RQF-04 | | | | | |X| | | | | | |
-| RQF-05 | | | | | | | | |X| | | |
-| RQF-06 | | | | | | | | | |X| | |
-| RQF-07 | | | | | | | | | | |X| |
-| RQF-08 | | | | | | | | | | | |X|
-| RQF-09 | |X| | | | | | | | | | |
-| RQF-10 | | | | | | |X| | | | | |
-| RQF-11 | | |X| | | | | | | | | |
-| RQF-12 | | | | | | | |X| | | | |
-| RQNF-01 | | | | | | | | | | | | |
-| RQNF-02 | | | | | | | | | | | | |
-| RQNF-03 | | | | | | | | | | | | |
-| RQNF-04 | | | | | | | | | | | | |
-| RQNF-05 | | | | | | | | | | | | |
-| RQNF-06 | | | | | | | | | | | | |
-| RQNF-07 | | | | | | | | | | | | |
-| RQNF-08 | | | | | | | | | | | | |
-| RQNF-09 | | | | | | | | | | | | |
-| RQNF-10 | | | | | | | | | | | | |
-| RQNF-11 | | | | | | | | | | | | |
-| RQNF-12 | | | | | | | | | | | | |
+| | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 | US013 | US014 | US015 | US016 |
+|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+| RQF-01 |X| | | | | | | | | | | | | | | |
+| RQF-02 | | | |X| | | | | | | | | | | | |
+| RQF-03 | | | | |X| | | | | | | | | | | |
+| RQF-04 | | | | | |X| | | | | | | | | | |
+| RQF-05 | | | | | | | | |X| | | | | | | |
+| RQF-06 | | | | | | | | | |X| | | | | | |
+| RQF-07 | | | | | | | | | | |X| | | | | |
+| RQF-08 | | | | | | | | | | | |X| | | | |
+| RQF-09 | |X| | | | | | | | | | | | | | |
+| RQF-10 | | | | | | |X| | | | | | | | | |
+| RQF-11 | | |X| | | | | | | | | | | | | |
+| RQF-12 | | | | | | | |X| | | | | | | | |
+| RQF-13 | | | | | | | | | | | | |X| | | |
+| RQF-14 | | | | | | | | | | | | | |X| | |
+| RQF-15 | | | | | | | | | | | | | | |X| |
+| RQF-16 | | | | | | | | | | | | | | | |X|
+| RQNF-01 | | | | | | | | | | | | | | | | |
+| RQNF-02 | | | | | | | | | | | | | | | | |
+| RQNF-03 | | | | | | | | | | | | | | | | |
+| RQNF-04 | | | | | | | | | | | | | | | | |
+| RQNF-05 | | | | | | | | | | | | | | | | |
+| RQNF-06 | | | | | | | | | | | | | | | | |
+| RQNF-07 | | | | | | | | | | | | | | | | |
+| RQNF-08 | | | | | | | | | | | | | | | | |
+| RQNF-09 | | | | | | | | | | | | | | | | |
+| RQNF-10 | | | | | | | | | | | | | | | | |
+| RQNF-11 | | | | | | | | | | | | | | | | |
+| RQNF-12 | | | | | | | | | | | | | | | | |
+| RQNF-13 | | | | | | | | | | | | | | | | |
+| RQNF-14 | | | | | | | | | | | | | | | | |
+| RQNF-15 | | | | | | | | | | | | | | | | |
+| RQNF-16 | | | | | | | | | | | | | | | | |
