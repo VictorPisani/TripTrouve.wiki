@@ -5,6 +5,9 @@
 > - US002 - Eu como Contribuinte quero poder editar meus pacotes de viagens para poder atualizar os usuários do estado que se encontra o pacote.
 > - US003 - Eu como Usuário quero um chat para poder retirar minhas dúvidas a qualquer minuto.
 > - US013 - Eu como usuário do TripTrouve gostaria de ter uma interface rápida e intuitiva, facilitando a escolha do meu destino.
+> - US020 - Como um usuário, após retornar de uma viagem, eu quero poder avaliar o pacote de viagem adquirido, para compartilhar minha experiência e contribuir para a melhoria dos serviços oferecidos.
+> - US021 - Eu como cliente da TripTrouve gostaria de uma aba de relatos de outros clientes para ver como foram as outras experiências para o mesmo lugar que eu pretendo ir.
+> - US022 - Eu como usuário necessito de um suporte para sanar dúvidas específicas e de rápida resolução. 
 
 ### Should Have:
 > - US004 - Como uma gerente de projetos, desejo poder aplicar filtros avançados à minha pesquisa de pacotes de viagens para refinar os resultados. 
@@ -14,6 +17,11 @@
 > - US008 - Eu como Usuário quero poder ver relatos de outros clientes para poder me dar segurança na compra.
 > - US014 - Eu como analista de desempenho, quero um espaço dedicado aos feedbacks dos usuários, tornando as possíveis atualizações mais eficientes. 
 > - US015 - Eu como usuário, gostaria de um SAC humanizado, facilitando a compreensão e ajudando na resolução do problema de forma mais prática. 
+> - US017 - Como um usuário, eu quero pesquisar pacotes de viagens para o Caribe com dados flexíveis, para encontrar a melhor opção de acordo com meu orçamento e disponibilidade.
+> - US018 - Como um usuário, eu desejo poder visualizar detalhes completos de um pacote de viagem para a Europa, incluindo itinerário, atrações e atividades inclusas, para tomar uma decisão informada.
+> - US019 - Como um usuário, eu gostaria de poder personalizar um pacote de viagem para a Ásia, adicionando serviços extras como traslados e passeios opcionais, para atender às minhas preferências específicas.
+> - US023 - Eu representado como cliente gostaria de avaliar cada sugestão de viajem para que as futuras sugestões sejam relacionadas a minha avaliação da sugestão anterior.
+> - US024 - Eu como usuário gostaria de um aplicativo de design minimalista e intuitivo para fácil uso e métodos de pesquisas rápidas.
 
 ### Could Have:
 > - US009 - Como empreendedor, gostaria de receber avaliações sobre os pacotes de viagens com base em minhas preferências.
@@ -236,6 +244,109 @@
 | Pós-condição: | Os usuários recebem notificações de propostas personalizadas que atendem às suas preferências, possibilitando a descoberta de novas opções de viagem de forma conveniente. |
 | Efeitos colaterais: | Nenhum. |
 
+| RQF - 17 | Pesquisa Flexível de Pacotes de Viagens para o Caribe |
+|-|-|
+| Função: | Oferecer uma pesquisa flexível de pacotes de viagens para o Caribe, permitindo que os usuários encontrem a melhor opção de acordo com seu orçamento e disponibilidade. |
+| Descrição: | Esta função permite que os usuários realizem uma pesquisa de pacotes de viagens para o Caribe com dados flexíveis, como datas de viagem, faixa de preço e outros critérios, facilitando a busca pela melhor opção personalizada. |
+| Entradas: | Critérios flexíveis de pesquisa, como datas de viagem, faixa de preço, tipo de acomodação, entre outros. |
+| Origem: | Usuário. |
+| Saídas: | Lista de pacotes de viagens para o Caribe que correspondem aos critérios de pesquisa fornecidos. |
+| Destino: | Página de resultados de pesquisa no TripTrouve. |
+| Ação: | O sistema permite que os usuários ingressem seus critérios de pesquisa flexíveis, processa esses dados e retorna uma lista de pacotes de viagens para o Caribe que atendam às suas preferências. |
+| Pré-condição: | Usuário autenticado no TripTrouve e na página de pesquisa de pacotes de viagens. |
+| Pós-condição: | O usuário visualiza uma lista de opções de pacotes de viagens para o Caribe que correspondem aos critérios de pesquisa flexíveis fornecidos, facilitando a escolha da melhor opção de acordo com seu orçamento e disponibilidade. |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 18 | Visualização Detalhada de Pacotes de Viagens para a Europa |
+|-|-|
+| Função: | Permitir que os usuários visualizem detalhes completos de um pacote de viagem para a Europa, incluindo itinerário, atrações e atividades inclusas. |
+| Descrição: | Esta função oferece aos usuários a capacidade de acessar informações detalhadas sobre um pacote de viagem específico para a Europa, fornecendo um itinerário completo, lista de atrações e atividades inclusas, para que possam tomar uma decisão informada. |
+| Entradas: | Seleção de um pacote de viagem para a Europa. |
+| Origem: | Usuário. |
+| Saídas: | Detalhes completos do pacote de viagem, incluindo itinerário, atrações e atividades inclusas. |
+| Destino: | Página de detalhes do pacote de viagem no TripTrouve. |
+| Ação: | O sistema exibe uma página dedicada ao pacote de viagem selecionado, apresentando um itinerário detalhado, lista de atrações e atividades inclusas, permitindo que os usuários analisem todas as informações relevantes antes de tomar uma decisão. |
+| Pré-condição: | Usuário autenticado no TripTrouve e navegando na página de detalhes do pacote de viagem. |
+| Pós-condição: | O usuário visualiza detalhes completos do pacote de viagem para a Europa, permitindo uma análise detalhada para tomar uma decisão informada sobre a reserva. |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 19 | Personalização de Pacotes de Viagens para a Ásia |
+|-|-|
+| Função: | Permitir que os usuários personalizem um pacote de viagem para a Ásia, adicionando serviços extras como traslados e passeios opcionais para atender às suas preferências específicas. |
+| Descrição: | Esta função oferece aos usuários a capacidade de personalizar um pacote de viagem para a Ásia, selecionando e adicionando serviços extras, como traslados e passeios opcionais, para atender às suas preferências e necessidades específicas. |
+| Entradas: | Seleção de um pacote de viagem para a Ásia, escolha de serviços extras como traslados e passeios opcionais. |
+| Origem: | Usuário. |
+| Saídas: | Pacote de viagem personalizado com serviços extras selecionados pelo usuário. |
+| Destino: | Página de personalização de pacotes de viagens no TripTrouve. |
+| Ação: | O sistema permite que os usuários selecionem um pacote de viagem para a Ásia e personalizem adicionando serviços extras, como traslados e passeios opcionais, durante o processo de reserva. |
+| Pré-condição: | Usuário autenticado no TripTrouve e navegando na página de personalização de pacotes de viagens. |
+| Pós-condição: | O usuário finaliza a personalização do pacote de viagem para a Ásia, garantindo que atenda às suas preferências específicas e necessidades de viagem. |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 20 | Avaliação de Pacotes de Viagens |
+|-|-|
+| Função: | Permitir que os usuários avaliem os pacotes de viagens adquiridos após retornar de uma viagem. |
+| Descrição: | Esta função oferece aos usuários a capacidade de compartilhar suas experiências avaliando os pacotes de viagens que adquiriram, contribuindo para a melhoria dos serviços oferecidos e ajudando outros usuários a tomarem decisões informadas. |
+| Entradas: | Avaliação do pacote de viagem (por exemplo: classificação por estrelas, comentários). |
+| Origem: | Usuário. |
+| Saídas: | Avaliação registrada e disponibilizada para outros usuários visualizarem. |
+| Destino: | Página de avaliação de pacotes de viagens no TripTrouve. |
+| Ação: | O sistema permite que os usuários acessem uma página dedicada à avaliação de pacotes de viagens após retornarem de uma viagem, onde podem fornecer uma classificação por estrelas e comentários sobre sua experiência. |
+| Pré-condição: | Usuário autenticado no TripTrouve e acessando a página de avaliação de pacotes de viagens após retornar de uma viagem. |
+| Pós-condição: | A avaliação do pacote de viagem é registrada no sistema e disponibilizada para outros usuários visualizarem, contribuindo para a melhoria contínua dos serviços oferecidos. |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 21 | Aba de Relatos de Outros Clientes |
+|-|-|
+| Função: | Implementar uma aba de relatos de outros clientes na TripTrouve, permitindo aos usuários verem as experiências de outros clientes para o mesmo lugar que pretendem visitar. |
+| Descrição: | Esta função oferece aos clientes da TripTrouve a capacidade de acessar uma aba dedicada onde podem visualizar relatos e experiências de outros clientes que visitaram o mesmo destino, ajudando-os a tomar decisões mais informadas sobre suas viagens. |
+| Entradas: | Navegação na aba de relatos de outros clientes. |
+| Origem: | Cliente da TripTrouve. |
+| Saídas: | Relatos e experiências compartilhadas por outros clientes. |
+| Destino: | Página de relatos de outros clientes na TripTrouve. |
+| Ação: | O sistema disponibiliza uma aba na TripTrouve onde os clientes podem visualizar relatos e experiências compartilhadas por outros clientes que visitaram o mesmo destino, oferecendo insights e informações úteis para suas próprias viagens. |
+| Pré-condição: | Cliente autenticado na TripTrouve e navegando na plataforma. |
+| Pós-condição: | Os clientes têm acesso a relatos de outros clientes, o que contribui para uma decisão mais informada e uma experiência de viagem mais satisfatória. |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 22 | Suporte para Dúvidas Específicas e Rápida Resolução |
+|-|-|
+| Função: | Implementar um suporte dedicado para sanar dúvidas específicas dos usuários com rápida resolução. |
+| Descrição: | Esta função oferece aos usuários um canal de suporte dedicado, onde podem receber assistência para dúvidas específicas e obter uma rápida resolução de problemas ou questões relacionadas à plataforma. |
+| Entradas: | Dúvidas específicas dos usuários. |
+| Origem: | Usuário. |
+| Saídas: | Resolução das dúvidas dos usuários. |
+| Destino: | Canal de suporte da TripTrouve. |
+| Ação: | O sistema disponibiliza um canal de suporte dedicado, como um chat ao vivo ou um sistema de tickets, onde os usuários podem enviar suas dúvidas específicas e receber respostas rápidas e precisas da equipe de suporte. |
+| Pré-condição: | Usuário autenticado na TripTrouve e acessando o canal de suporte. |
+| Pós-condição: | As dúvidas dos usuários são resolvidas de forma rápida e eficiente, garantindo uma experiência satisfatória e proporcionando maior confiança na plataforma. |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 23 | Avaliação de Sugestões de Viagem |
+|-|-|
+| Função: | Permitir que os clientes avaliem cada sugestão de viagem recebida, influenciando as futuras sugestões com base em suas avaliações anteriores. |
+| Descrição: | Esta função oferece aos clientes a capacidade de avaliar cada sugestão de viagem recebida, fornecendo feedback sobre sua relevância e satisfação, e utilizando essas avaliações para personalizar e aprimorar as futuras sugestões de viagem. |
+| Entradas: | Avaliação de sugestões de viagem (por exemplo: classificação por estrelas, comentários). |
+| Origem: | Cliente da TripTrouve. |
+| Saídas: | Avaliação registrada e considerada para futuras sugestões de viagem. |
+| Destino: | Sistema de recomendação de viagens da TripTrouve. |
+| Ação: | O sistema permite que os clientes avaliem cada sugestão de viagem recebida, atribuindo uma classificação por estrelas e/ou deixando comentários, e utiliza essas avaliações para ajustar e personalizar as futuras sugestões de viagem de acordo com as preferências do cliente. |
+| Pré-condição: | Cliente autenticado na TripTrouve e visualizando uma sugestão de viagem. |
+| Pós-condição: | A avaliação da sugestão de viagem é registrada no sistema e considerada para futuras recomendações, garantindo que as sugestões sejam mais relevantes e alinhadas com as preferências do cliente ao longo do tempo. |
+| Efeitos colaterais: | Nenhum. |
+
+| RQF - 24 | Aplicativo de Design Minimalista e Intuitivo |
+|-|-|
+| Função: | Desenvolver um aplicativo com design minimalista e intuitivo para facilitar o uso e proporcionar métodos de pesquisa rápidos. |
+| Descrição: | Esta função visa criar um aplicativo com uma interface limpa e intuitiva, facilitando a navegação e o uso para os usuários, além de oferecer métodos de pesquisa rápidos para uma experiência eficiente. |
+| Entradas: | Interações do usuário com o aplicativo. |
+| Origem: | Usuário. |
+| Saídas: | Interface do aplicativo, resultados de pesquisa. |
+| Destino: | Dispositivo móvel dos usuários. |
+| Ação: | O sistema desenvolve um aplicativo com um design minimalista, usando elementos visuais simples e intuitivos, além de fornecer métodos de pesquisa eficazes que retornam resultados rapidamente. |
+| Pré-condição: | Aplicativo instalado e aberto no dispositivo móvel. |
+| Pós-condição: | Os usuários experimentam uma interface de usuário minimalista e intuitiva que facilita a navegação e o uso do aplicativo, além de permitir pesquisas rápidas e eficientes. |
+| Efeitos colaterais: | Nenhum. |
 
 ## Requisitos não-funcionais:
 > - RQNF-01 - Desempenho otimizado, garantindo tempos de carregamento rápidos e resposta ágil mesmo em períodos de alta demanda, como durante promoções ou períodos de férias. [Velocidade]
@@ -243,46 +354,69 @@
 > - RQNF-03 - Usabilidade intuitiva e acessibilidade, assegurando que o software seja fácil de usar para uma ampla gama de usuários, independentemente de suas habilidades técnicas ou necessidades especiais. [Facilidade de uso] 
 > - RQNF-04 - Escalabilidade flexível, permitindo que o sistema se ajuste facilmente a picos inesperados de tráfego e crescimento contínuo do número de usuários. [Confiabilidade] 
 > - RQNF-05 - O app deve abrir em até 8 segundos. [Velocidade]
-> - RQNF-06 - O app deve ser capaz de guardar informações de outras viagens já feitas. [Portabilidade] 
+> - RQNF-06 - O app deve ser capaz de guardar informações de outras viagens já feitas. [Eficiência] 
 > - RQNF-07 - O app deve ser em tons claros de laranja, azul e branco porque me lembram viagens. [Facilidade de uso]
 > - RQNF-08 - O app deve pesar menos que 1GB. [Tamanho]
 > - RQNF-09 - O app deve ficar sem cair 99.9% do tempo. [Confiabilidade]
 > - RQNF-10 - O app deve abrir os pacotes em menos de 3 segundos. [Velocidade]
 > - RQNF-11 - Os pacotes de viagens devem conter as informações corretas dadas pelo vendedor. [Confiabilidade]
+> - RQNF-12 - Eu gostaria que o aplicativo tenha um design que seja com cores vivas. [Estética]
+> - RQNF-13 - Eu quero que o aplicativo armazene os dados com a política de segurança de dados. [Segurança]
+> - RQNF-14 - Eu quero que o aplicativo seja intuitivo e acessível para todos os tipos de usuários, do experiente ao mais novato em tecnologia. [Facilidade de uso]
+> - RQNF-15 - Eu quero que o aplicativo tenha um bom desempenho e confiabilidade, para garantir uma experiência mais fluida. [Confiabilidade]
+> - RQNF-16 - Eu quero que o app tenha transições de telas animadas, deixando esteticamente mais polido os acessos dentro da plataforma. [Estética]
+> - RQNF-17 - Quero uma página de início com cores mais chamativas, com design baseado em simbologias de turismo. [Estética]
+> - RQNF-18 - Quero que o aplicativo tenha a opção de modo noturno, para usuários que preferem o baixo brilho da tela.
 
 ## Matriz de rastreabilidade
 
-| | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 | US013 | US014 | US015 | US016 |
-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-| RQF-01 |X| | | | | | | | | | | | | | | |
-| RQF-02 | | | |X| | | | | | | | | | | | |
-| RQF-03 | | | | |X| | | | | | | | | | | |
-| RQF-04 | | | | | |X| | | | | | | | | | |
-| RQF-05 | | | | | | | | |X| | | | | | | |
-| RQF-06 | | | | | | | | | |X| | | | | | |
-| RQF-07 | | | | | | | | | | |X| | | | | |
-| RQF-08 | | | | | | | | | | | |X| | | | |
-| RQF-09 | |X| | | | | | | | | | | | | | |
-| RQF-10 | | | | | | |X| | | | | | | | | |
-| RQF-11 | | |X| | | | | | | | | | | | | |
-| RQF-12 | | | | | | | |X| | | | | | | | |
-| RQF-13 | | | | | | | | | | | | |X| | | |
-| RQF-14 | | | | | | | | | | | | | |X| | |
-| RQF-15 | | | | | | | | | | | | | | |X| |
-| RQF-16 | | | | | | | | | | | | | | | |X|
-| RQNF-01 | | | | | | | | | | | | | | | | |
-| RQNF-02 | | | | | | | | | | | | | | | | |
-| RQNF-03 | | | | | | | | | | | | | | | | |
-| RQNF-04 | | | | | | | | | | | | | | | | |
-| RQNF-05 | | | | | | | | | | | | | | | | |
-| RQNF-06 | | | | | | | | | | | | | | | | |
-| RQNF-07 | | | | | | | | | | | | | | | | |
-| RQNF-08 | | | | | | | | | | | | | | | | |
-| RQNF-09 | | | | | | | | | | | | | | | | |
-| RQNF-10 | | | | | | | | | | | | | | | | |
-| RQNF-11 | | | | | | | | | | | | | | | | |
-| RQNF-12 | | | | | | | | | | | | | | | | |
-| RQNF-13 | | | | | | | | | | | | | | | | |
-| RQNF-14 | | | | | | | | | | | | | | | | |
-| RQNF-15 | | | | | | | | | | | | | | | | |
-| RQNF-16 | | | | | | | | | | | | | | | | |
+| | US001 | US002 | US003 | US004 | US005 | US006 | US007 | US008 | US009 | US010 | US011 | US012 | US013 | US014 | US015 | US016 | US017 | US018 | US019 | US020 | US021 | US022 | US023 | US024 |
+|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+| RQF-01 |X| | | | | | | | | | | | | | | | | | | | | | | |
+| RQF-02 | | | |X| | | | | | | | | | | | | | | | | | | | |
+| RQF-03 | | | | |X| | | | | | | | | | | | | | | | | | | |
+| RQF-04 | | | | | |X| | | | | | | | | | | | | | | | | | |
+| RQF-05 | | | | | | | | |X| | | | | | | | | | | | | | | |
+| RQF-06 | | | | | | | | | |X| | | | | | | | | | | | | | |
+| RQF-07 | | | | | | | | | | |X| | | | | | | | | | | | | |
+| RQF-08 | | | | | | | | | | | |X| | | | | | | | | | | | |
+| RQF-09 | |X| | | | | | | | | | | | | | | | | | | | | | |
+| RQF-10 | | | | | | |X| | | | | | | | | | | | | | | | | |
+| RQF-11 | | |X| | | | | | | | | | | | | | | | | | | | | |
+| RQF-12 | | | | | | | |X| | | | | | | | | | | | | | | | |
+| RQF-13 | | | | | | | | | | | | |X| | | | | | | | | | | |
+| RQF-14 | | | | | | | | | | | | | |X| | | | | | | | | | |
+| RQF-15 | | | | | | | | | | | | | | |X| | | | | | | | | |
+| RQF-16 | | | | | | | | | | | | | | | |X| | | | | | | | |
+| RQF-17 | | | | | | | | | | | | | | | | |X| | | | | | | |
+| RQF-18 | | | | | | | | | | | | | | | | | |X| | | | | | |
+| RQF-19 | | | | | | | | | | | | | | | | | | |X| | | | | |
+| RQF-20 | | | | | | | | | | | | | | | | | | | |X| | | | |
+| RQF-21 | | | | | | | | | | | | | | | | | | | | |X| | | |
+| RQF-22 | | | | | | | | | | | | | | | | | | | | | |X| | |
+| RQF-23 | | | | | | | | | | | | | | | | | | | | | | |X| |
+| RQF-24 | | | | | | | | | | | | | | | | | | | | | | | |X|
+| RQNF-01 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-02 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-03 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-04 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-05 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-06 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-07 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-08 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-09 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-10 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-11 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-12 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-13 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-14 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-15 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-16 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-17 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-18 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-19 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-20 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-21 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-22 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-23 | | | | | | | | | | | | | | | | | | | | | | | | |
+| RQNF-24 | | | | | | | | | | | | | | | | | | | | | | | | |
