@@ -366,7 +366,13 @@
 > - RQNF-15 - Eu quero que o aplicativo tenha um bom desempenho e confiabilidade, para garantir uma experiência mais fluida. [Confiabilidade]
 > - RQNF-16 - Eu quero que o app tenha transições de telas animadas, deixando esteticamente mais polido os acessos dentro da plataforma. [Estética]
 > - RQNF-17 - Quero uma página de início com cores mais chamativas, com design baseado em simbologias de turismo. [Estética]
-> - RQNF-18 - Quero que o aplicativo tenha a opção de modo noturno, para usuários que preferem o baixo brilho da tela.
+> - RQNF-18 - Quero que o aplicativo seja confidente com minhas escolhas, evitando a venda informações a terceiros. [Confiabilidade]
+> - RQNF-19 - Quero que o aplicativo seja multiplataforma, abrangendo sistemas operacionais diferentes como iOS, Android, Mac, Windows, etc. [Postabilidade]
+> - RQNF-20 - O sistema deve responder a consultas de usuários em menos de 1 segundo, mesmo sob carga máxima. [Desempenho]
+> - RQNF-21 - Os dados dos usuários devem ser criptografados durante a transmissão e armazenamento, seguindo os padrões de segurança mais recentes da indústria. [Segurança]
+> - RQNF-22 - O sistema deve estar disponível para uso 24 horas por dia, 7 dias por semana, com um tempo de inatividade planejado de no máximo 1 hora por mês para manutenção. [Disponibilidade]
+> - RQNF-23 - O sistema deve ser capaz de lidar com um aumento de 100% na carga de trabalho sem comprometer significativamente o desempenho. [Escalabilidade]
+> - RQNF-24 - O código-fonte do sistema deve ser bem documentado e seguir as melhores práticas de codificação para facilitar a manutenção e a evolução futura do software. [Manutenibilidade]
 
 ## Matriz de rastreabilidade
 
