@@ -351,7 +351,7 @@
 ## Requisitos não-funcionais:
 > - RQNF-01 - Desempenho otimizado, garantindo tempos de carregamento rápidos e resposta ágil mesmo em períodos de alta demanda, como durante promoções ou períodos de férias. [Velocidade]
 > - RQNF-02 - Segurança robusta, incluindo criptografia de dados sensíveis dos usuários, conformidade com padrões de segurança da indústria e proteção contra fraudes. [Robustez]
-> - RQNF-03 - Usabilidade intuitiva e acessibilidade, assegurando que o software seja fácil de usar para uma ampla gama de usuários, independentemente de suas habilidades técnicas ou necessidades especiais. [Facilidade de uso] 
+> - RQNF-03 - Usabilidade clara, a qual assegura que o software seja fácil de usar para uma ampla gama de usuários, independentemente de suas habilidades técnicas ou necessidades especiais. [Facilidade de uso] 
 > - RQNF-04 - Escalabilidade flexível, permitindo que o sistema se ajuste facilmente a picos inesperados de tráfego e crescimento contínuo do número de usuários. [Confiabilidade] 
 > - RQNF-05 - O app deve abrir em até 8 segundos. [Velocidade]
 > - RQNF-06 - O app deve ser capaz de guardar informações de outras viagens já feitas. [Eficiência] 
@@ -362,7 +362,7 @@
 > - RQNF-11 - Os pacotes de viagens devem conter as informações corretas dadas pelo vendedor. [Confiabilidade]
 > - RQNF-12 - Eu gostaria que o aplicativo tenha um design que seja com cores vivas. [Estética]
 > - RQNF-13 - Eu quero que o aplicativo armazene os dados com a política de segurança de dados. [Segurança]
-> - RQNF-14 - Eu quero que o aplicativo seja intuitivo e acessível para todos os tipos de usuários, do experiente ao mais novato em tecnologia. [Facilidade de uso]
+> - RQNF-14 - Eu quero que o aplicativo seja acessível para todos os tipos de usuários, do experiente ao mais novato em tecnologia. [Facilidade de uso]
 > - RQNF-15 - Eu quero que o aplicativo tenha um bom desempenho e confiabilidade, para garantir uma experiência mais fluida. [Confiabilidade]
 > - RQNF-16 - Eu quero que o app tenha transições de telas animadas, deixando esteticamente mais polido os acessos dentro da plataforma. [Estética]
 > - RQNF-17 - Quero uma página de início com cores mais chamativas, com design baseado em simbologias de turismo. [Estética]
