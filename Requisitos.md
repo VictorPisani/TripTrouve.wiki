@@ -354,7 +354,7 @@
 > - RQNF-03 - Usabilidade clara, a qual assegura que o software seja fácil de usar para uma ampla gama de usuários, independentemente de suas habilidades técnicas ou necessidades especiais. [Facilidade de uso] 
 > - RQNF-04 - Escalabilidade flexível, permitindo que o sistema se ajuste facilmente a picos inesperados de tráfego e crescimento contínuo do número de usuários. [Confiabilidade] 
 > - RQNF-05 - O app deve abrir em até 8 segundos. [Velocidade]
-> - RQNF-06 - O app deve ser capaz de guardar informações de outras viagens já feitas. [Eficiência] 
+> - RQNF-06 - O software deve ser capaz de lidar com um aumento significativo no número de usuários e transações sem comprometer a qualidade do serviço. [Escalabilidade] 
 > - RQNF-07 - O app deve ser em tons claros de laranja, azul e branco porque me lembram viagens. [Facilidade de uso]
 > - RQNF-08 - O app deve pesar menos que 1GB. [Tamanho]
 > - RQNF-09 - O app deve ficar sem cair 99.9% do tempo. [Confiabilidade]
@@ -372,7 +372,7 @@
 > - RQNF-21 - Os dados dos usuários devem ser criptografados durante a transmissão e armazenamento, seguindo os padrões de segurança mais recentes da indústria. [Segurança]
 > - RQNF-22 - O sistema deve estar disponível para uso 24 horas por dia, 7 dias por semana, com um tempo de inatividade planejado de no máximo 1 hora por mês para manutenção. [Disponibilidade]
 > - RQNF-23 - O sistema deve ser capaz de lidar com um aumento de 100% na carga de trabalho sem comprometer significativamente o desempenho. [Escalabilidade]
-> - RQNF-24 - O código-fonte do sistema deve ser bem documentado e seguir as melhores práticas de codificação para facilitar a manutenção e a evolução futura do software. [Manutenibilidade]
+> - RQNF-24 - Deve ser capaz de se adaptar a diferentes dispositivos e tamanhos de tela, garantindo uma experiência consistente em computadores, tablets e smartphones. [Adaptabilidade]
 
 ## Matriz de rastreabilidade
 
