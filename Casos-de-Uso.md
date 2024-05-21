@@ -143,7 +143,7 @@
 | 7.2 | O Sistema exibe uma mensagem de erro ao Usuário, informando que a reserva não pôde ser concluída e sugerindo tentar novamente mais tarde. |
 | 7.3 | O Usuário pode optar por tentar novamente ou salvar a busca para concluir a reserva mais tarde. |
 
-### Fluxos Alternativos para Requisito A.3: Sistema de Recomendação de Locais.
+### Fluxos Alternativos para Requisito A.4: Sistema de Recomendação de Locais.
 
 | Passo | Ação |
 |-|-|
