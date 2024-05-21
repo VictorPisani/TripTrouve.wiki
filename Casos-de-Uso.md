@@ -3,6 +3,7 @@
 > - Requisito A.1: O sistema TripTrouve permitirá que um Usuário personalize filtros de busca para encontrar pacotes de viagem, desde que os critérios selecionados sejam validados e cruzados com as ofertas disponíveis no Banco de Dados de Pacotes.
 > - Requisito A.2: O sistema de recomendação de viagens permitirá que um Usuário obtenha uma lista de destinos recomendados com base em suas preferências de viagem, desde que os dados de preferência do usuário sejam verificados e processados pelo Algoritmo de Recomendação.
 > - Requisito A.3: O requisito funcional consiste na implementação de um sistema de reservas de hotel online que permita aos usuários realizar reservas de quartos de hotel de forma conveniente e eficiente. Os usuários poderão selecionar as datas de check-in e check-out desejadas, escolher o tipo de quarto e indicar o número de hóspedes para efetuar uma reserva.
+> - Requisito A.4: O Usuário logo quando efetuar o login no site ou aplicativo terá uma série de perguntas básicas para enfim começarmos a recomendar lugares que se adaptam ao gosto do usuário 
 
 ## Casos de Uso:
 
