@@ -117,3 +117,15 @@
 | 7.1 | O Sistema encontra um erro ao tentar confirmar a reserva (ex: problema de conexão, erro no sistema). |
 | 7.2 | O Sistema exibe uma mensagem de erro ao Usuário, informando que a reserva não pôde ser concluída e sugerindo tentar novamente mais tarde. |
 | 7.3 | O Usuário pode optar por tentar novamente ou salvar a busca para concluir a reserva mais tarde. |
+
+## Diagrama de Casos de Uso UML
+
+### A.1.
+![RequisitoA1 drawio](https://github.com/VictorPisani/TripTrouve/assets/162510692/8a5dbb67-c7d9-48a2-a98b-6f9795c7ce97)
+
+### A.2.
+![RequisitoA2 drawio](https://github.com/VictorPisani/TripTrouve/assets/162510692/fe53ec2f-3fc0-4c86-9c91-340f78e335a1)
+
+### A.3.
+![RequisitoA3 drawio](https://github.com/VictorPisani/TripTrouve/assets/162510692/39dd2760-f43d-44ef-8626-2586ae1587ad)
+
