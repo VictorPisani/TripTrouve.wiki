@@ -2,6 +2,7 @@
 
 > - Requisito A.1: O sistema TripTrouve permitirá que um Usuário personalize filtros de busca para encontrar pacotes de viagem, desde que os critérios selecionados sejam validados e cruzados com as ofertas disponíveis no Banco de Dados de Pacotes.
 > - Requisito A.2: O sistema de recomendação de viagens permitirá que um Usuário obtenha uma lista de destinos recomendados com base em suas preferências de viagem, desde que os dados de preferência do usuário sejam verificados e processados pelo Algoritmo de Recomendação.
+> - Requisito A.3: O requisito funcional consiste na implementação de um sistema de reservas de hotel online que permita aos usuários realizar reservas de quartos de hotel de forma conveniente e eficiente. Os usuários poderão selecionar as datas de check-in e check-out desejadas, escolher o tipo de quarto e indicar o número de hóspedes para efetuar uma reserva.
 
 ## Casos de Uso:
 
@@ -28,6 +29,18 @@
 | Atores Secundários | Sistema TripTrouve |
 | Gatilho | O Usuário acessa a página de recomendações de viagem e solicita uma lista de destinos recomendados. |
 | Casos Incluídos | - O Usuário atualiza suas preferências de viagem (tipo de viagem, atividades preferidas, destinos de interesse, etc.).<br>- O Algoritmo de Recomendação verifica e processa as preferências do Usuário.<br>- O sistema busca no Banco de Dados de Pacotes as ofertas que correspondem às preferências do Usuário.<br>- O sistema exibe a lista de destinos recomendados ao Usuário. |
+
+| Campo | Descrição |
+|-|-|
+| Requisitos Relacionados | Requisito A.3 |
+| Descrição Detalhada | O sistema permitirá aos usuários realizar reservas de quartos de hotel de forma online, selecionando dados de check-in e check-out, tipo de quarto e número de hóspedes. |
+| Pré-Condições | - O Usuário deve estar autenticado na plataforma TripTrouve.<br>- O Banco de Dados de Hotéis deve estar atualizado com a disponibilidade de quartos. |
+| Pós-Condição de Sucesso | A reserva do quarto de hotel é confirmada e o usuário recebe uma confirmação da reserva. |
+| Pós-Condição de Falha | Caso a reserva não possa ser concluída, o sistema exibe uma mensagem de erro informando o motivo da falha (ex: falta de disponibilidade, erro de sistema). |
+| Atores Principais | Usuário |
+| Atores Secundários | Sistema TripTrouve |
+| Gatilho | O Usuário acessa a página de reservas de hotel e inicia o processo de reserva. |
+| Casos Incluídos | - O Usuário seleciona as datas de check-in e check-out.<br>- O Usuário escolhe o tipo de quarto.<br>- O Usuário informa o número de hóspedes.<br>- O Sistema verifica a disponibilidade dos quartos selecionados.<br>- O Sistema confirma a reserva e exibe os detalhes da mesma para o Usuário. |
 
 ## Fluxo Principal:
 
@@ -57,6 +70,19 @@
 | 7 | O Sistema exibe uma lista de destinos recomendados ao Usuário, baseando-se nas preferências processadas. |
 | 8 | O Usuário visualiza as recomendações e pode optar por explorar os destinos sugeridos, comparar opções, ver detalhes ou efetuar a compra de um pacote recomendado. |
 
+### Requisito A.3: Sistema de Reservas de Hotel
+
+| Passo | Ação |
+|-|-|
+| 1 | O Usuário acessa a plataforma TripTrouve (Web, Android ou iOS) e faz login. |
+| 2 | O Usuário navega até a página de reservas de hotel. |
+| 3 | O Usuário seleciona as datas de check-in e check-out. |
+| 4 | O Usuário escolhe o tipo de quarto desejado. |
+| 5 | O Usuário informa o número de hóspedes. |
+| 6 | O Sistema verifica a disponibilidade dos quartos com base nos critérios selecionados. |
+| 7 | O Sistema confirma a reserva e exibe os detalhes da mesma para o Usuário. |
+| 8 | O Usuário finaliza a reserva e recebe uma confirmação da mesma via e-mail ou notificação no aplicativo. |
+
 ## Fluxos Alternativos:
 
 ### Fluxos Alternativos para Requisito A.1: Personalização de Filtros e Locais para Viajar
@@ -80,3 +106,14 @@
 | 6.1 | O Algoritmo de Recomendação não encontra destinos que correspondam às preferências do Usuário. |
 | 6.2 | O Sistema exibe uma mensagem informando que não há recomendações disponíveis no momento e sugere explorar outras opções ou ajustar as preferências. |
 | 6.3 | O Usuário ajusta as preferências de viagem e solicita novamente as recomendações. |
+
+### Fluxos Alternativos para Requisito A.3: Sistema de Reservas de Hotel
+
+| Passo | Ação |
+|-|-|
+| 6.1 | O Sistema identifica que não há quartos disponíveis para as datas e critérios selecionados. |
+| 6.2 | O Sistema exibe uma mensagem informando que não há disponibilidade para as datas e critérios selecionados, sugerindo outras datas ou tipos de quarto. |
+| 6.3 | O Usuário ajusta as datas, tipo de quarto ou número de hóspedes e tenta novamente. |
+| 7.1 | O Sistema encontra um erro ao tentar confirmar a reserva (ex: problema de conexão, erro no sistema). |
+| 7.2 | O Sistema exibe uma mensagem de erro ao Usuário, informando que a reserva não pôde ser concluída e sugerindo tentar novamente mais tarde. |
+| 7.3 | O Usuário pode optar por tentar novamente ou salvar a busca para concluir a reserva mais tarde. |
