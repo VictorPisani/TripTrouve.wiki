@@ -4,6 +4,7 @@
 > - Requisito A.2: O sistema de recomendação de viagens permitirá que um Usuário obtenha uma lista de destinos recomendados com base em suas preferências de viagem, desde que os dados de preferência do usuário sejam verificados e processados pelo Algoritmo de Recomendação.
 > - Requisito A.3: O requisito funcional consiste na implementação de um sistema de reservas de hotel online que permita aos usuários realizar reservas de quartos de hotel de forma conveniente e eficiente. Os usuários poderão selecionar as datas de check-in e check-out desejadas, escolher o tipo de quarto e indicar o número de hóspedes para efetuar uma reserva.
 > - Requisito A.4: O Usuário logo quando efetuar o login no site ou aplicativo terá uma série de perguntas básicas para enfim começarmos a recomendar lugares que se adaptam ao gosto do usuário 
+> - Requisito A.5: O sistema permite aos usuários visualizar e gerenciar seus pagamentos e faturas relacionados aos pacotes de viagens adquiridos.
 
 ## Casos de Uso:
 
@@ -54,6 +55,18 @@
 | Atores Secundários | Sistema TripTrouve |
 | Gatilho | O Usuário efetua login no site ou aplicativo. |
 | Casos Incluídos | Autenticar Usuário, Responder Perguntas de Preferências, Salvar Respostas, Gerar Recomendações |
+
+| Campo | Descrição |
+|-------|-----------|
+| Requisitos Relacionados | Requisito A.5. |
+| Descrição Detalhada | Gerenciamento de Pagamentos e Faturas |
+| Pré-Condições | O usuário deve estar autenticado no sistema.<br>O sistema deve ter histórico de pagamentos e faturas associados à conta do usuário. |
+| Pós-Condição de Sucesso | O usuário pode visualizar suas faturas e informações de pagamento.<br>O usuário pode atualizar suas informações de pagamento.<br>O sistema armazena de forma segura quaisquer alterações nas informações de pagamento. |
+| Pós-Condição de Falha | Se o usuário inserir credenciais inválidas, o sistema exibirá uma mensagem de erro e solicitará que o usuário tente novamente.<br>Se as novas informações de pagamento forem inválidas ou não puderem ser validadas, o sistema exibirá uma mensagem de erro e solicitará que o usuário corrija as informações. |
+| Atores Principais | Usuário autenticado (cliente que adquiriu pacotes de viagens) |
+| Atores Secundários | Empresa de Viagens |
+| Gatilho | Usuário acessa o aplicativo de viagens e faz login. |
+| Casos Incluídos | Notificação de pagamento pendente ou vencido: O sistema pode enviar notificações automáticas aos usuários sobre pagamentos pendentes ou vencidos. |
 
 ## Fluxo Principal:
 
@@ -108,6 +121,22 @@
 | 6 | O Sistema TripTrouve utiliza as respostas para gerar recomendações personalizadas de lugares. |
 | 7 | As recomendações são apresentadas ao Usuário na página principal. |
 
+### Requisito A.4: Gerenciamento de Pagamentos e Faturas.
+
+| Passo | Ação |
+|-------|------|
+| 1 | O usuário acessa o aplicativo de viagens e faz login. |
+| 2 | O sistema verifica as credenciais do usuário e autentica o login. |
+| 3 | O usuário navega até a seção de "Pagamentos e Faturas" no aplicativo. |
+| 4 | O sistema exibe uma lista de todas as faturas e pagamentos associados à conta do usuário. |
+| 5 | O usuário seleciona uma fatura para visualizar os detalhes. |
+| 6 | O sistema exibe os detalhes da fatura selecionada, incluindo data, valor, status do pagamento e métodos de pagamento disponíveis. |
+| 7 | O usuário escolhe atualizar as informações de pagamento. |
+| 8 | O sistema solicita as novas informações de pagamento do usuário. |
+| 9 | O usuário insere as novas informações de pagamento e confirma a atualização. |
+| 10 | O sistema valida as novas informações e atualiza o banco de dados. |
+| 11 | O sistema confirma ao usuário que as informações de pagamento foram atualizadas com sucesso. |
+
 ## Fluxos Alternativos:
 
 ### Fluxos Alternativos para Requisito A.1: Personalização de Filtros e Locais para Viajar.
@@ -150,6 +179,16 @@
 | 4.1 | O Sistema TripTrouve detecta que uma ou mais respostas fornecidas pelo Usuário são inválidas ou incompletas. |
 | 4.2 | O Sistema TripTrouve solicita ao Usuário que corrija ou complete as respostas. |
 | 4.3 | O Usuário corrige ou completa as respostas e prossegue para o próximo passo. |
+
+### Fluxos Alternativos para Requisito A.5: Gerenciamento de Pagamentos e Faturas
+
+| Passo | Ação |
+|-------|------|
+| 2.1 | O usuário insere credenciais inválidas. |
+| 2.2 | O sistema exibe uma mensagem de erro e solicita que o usuário tente novamente. |
+| 7.1 | O usuário insere novas informações de pagamento inválidas ou incompletas. |
+| 7.2 | O sistema exibe uma mensagem de erro indicando quais informações precisam ser corrigidas. |
+| 7.3 | O usuário corrige as informações de pagamento e tenta novamente. |
 
 ## Diagrama de Casos de Uso UML
 
