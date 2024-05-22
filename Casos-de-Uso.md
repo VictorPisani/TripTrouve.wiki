@@ -153,14 +153,5 @@
 
 ## Diagrama de Casos de Uso UML
 
-### A.1.
-![RequisitoA1 drawio](https://github.com/VictorPisani/TripTrouve/assets/162510692/8a5dbb67-c7d9-48a2-a98b-6f9795c7ce97)
+![DiagramaUML drawio](https://github.com/VictorPisani/TripTrouve/assets/162510692/d1ed9981-c947-4f38-80a0-552cdb632c1f)
 
-### A.2.
-![RequisitoA2 drawio](https://github.com/VictorPisani/TripTrouve/assets/162510692/fe53ec2f-3fc0-4c86-9c91-340f78e335a1)
-
-### A.3.
-![RequisitoA3 drawio](https://github.com/VictorPisani/TripTrouve/assets/162510692/39dd2760-f43d-44ef-8626-2586ae1587ad)
-
-### A.4.
-![RequisitoA4 drawio](https://github.com/VictorPisani/TripTrouve/assets/162510692/cfc70084-18d2-4eff-b250-8e7590750834)
