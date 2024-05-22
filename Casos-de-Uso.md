@@ -191,6 +191,5 @@
 | 7.3 | O usuário corrige as informações de pagamento e tenta novamente. |
 
 ## Diagrama de Casos de Uso UML
-
-![DiagramaUML drawio](https://github.com/VictorPisani/TripTrouve/assets/162510692/d1ed9981-c947-4f38-80a0-552cdb632c1f)
+![IMG-20240522-WA0064](https://github.com/VictorPisani/TripTrouve/assets/162510692/45a8aeab-5004-4333-bc42-002cdad1bf54)
 
