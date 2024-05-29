@@ -1,4 +1,7 @@
 
+# Diagrama de Casos de Uso UML
+![DiagramaUML drawio (1)](https://github.com/VictorPisani/TripTrouve/assets/162510692/38a1d180-ec67-4780-ad00-ea988d42af96)
+
 ## A.1.
 
 > - Requisito A.1: O sistema TripTrouve permitirá que um Usuário personalize filtros de busca para encontrar pacotes de viagem, desde que os critérios selecionados sejam validados e cruzados com as ofertas disponíveis no Banco de Dados de Pacotes.
@@ -206,6 +209,3 @@
 | 7.1 | O usuário insere novas informações de pagamento inválidas ou incompletas. |
 | 7.2 | O sistema exibe uma mensagem de erro indicando quais informações precisam ser corrigidas. |
 | 7.3 | O usuário corrige as informações de pagamento e tenta novamente. |
-
-## Diagrama de Casos de Uso UML
-![DiagramaUML drawio (1)](https://github.com/VictorPisani/TripTrouve/assets/162510692/38a1d180-ec67-4780-ad00-ea988d42af96)
