@@ -197,8 +197,6 @@
 | 10 | O sistema valida as novas informações e atualiza o banco de dados. |
 | 11 | O sistema confirma ao usuário que as informações de pagamento foram atualizadas com sucesso. |
 
-## Fluxos Alternativos:
-
 ### Fluxos Alternativos para Requisito A.5: Gerenciamento de Pagamentos e Faturas.
 
 | Passo | Ação |
