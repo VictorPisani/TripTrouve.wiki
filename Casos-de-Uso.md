@@ -1,12 +1,9 @@
-## Requisitos Funcionais:
+
+## A.1.
 
 > - Requisito A.1: O sistema TripTrouve permitirá que um Usuário personalize filtros de busca para encontrar pacotes de viagem, desde que os critérios selecionados sejam validados e cruzados com as ofertas disponíveis no Banco de Dados de Pacotes.
-> - Requisito A.2: O sistema de recomendação de viagens permitirá que um Usuário obtenha uma lista de destinos recomendados com base em suas preferências de viagem, desde que os dados de preferência do usuário sejam verificados e processados pelo Algoritmo de Recomendação.
-> - Requisito A.3: O requisito funcional consiste na implementação de um sistema de reservas de hotel online que permita aos usuários realizar reservas de quartos de hotel de forma conveniente e eficiente. Os usuários poderão selecionar as datas de check-in e check-out desejadas, escolher o tipo de quarto e indicar o número de hóspedes para efetuar uma reserva.
-> - Requisito A.4: O Usuário logo quando efetuar o login no site ou aplicativo terá uma série de perguntas básicas para enfim começarmos a recomendar lugares que se adaptam ao gosto do usuário 
-> - Requisito A.5: O sistema permite aos usuários visualizar e gerenciar seus pagamentos e faturas relacionados aos pacotes de viagens adquiridos.
 
-## Casos de Uso:
+### Caso de uso para Requisito A.1: Personalização de Filtros e Locais para Viajar.
 
 | Campo | Descrição |
 |-|-|
@@ -20,6 +17,36 @@
 | Gatilho | O Usuário acessa a página de busca de viagens e seleciona a opção de personalização de filtros. |
 | Casos Incluídos| - O Usuário seleciona os filtros desejados (destino, preço máximo, tipo de viagem, etc.).<br>- O sistema valida os critérios selecionados pelo Usuário.<br>- O sistema busca no Banco de Dados de Pacotes as ofertas que correspondem aos filtros selecionados. |
 
+### Fluxo Principal para Requisito A.1: Personalização de Filtros e Locais para Viajar.
+
+| Passo | Ação |
+|-|-|
+| 1 | O Usuário acessa a plataforma TripTrouve (Web, Android ou iOS) e faz login. |
+| 2 | O Usuário navega até a página de busca de viagens. |
+| 3 | O Usuário seleciona a opção de personalização de filtros de viagem. |
+| 4 | O Usuário escolhe os filtros desejados, como destino, preço máximo, tipo de viagem, data de viagem, duração da viagem, tipo de acomodação, e atividades incluídas. |
+| 5 | O Sistema valida os critérios selecionados pelo Usuário. |
+| 6 | O Sistema busca no Banco de Dados de Pacotes as ofertas que correspondem aos filtros definidos pelo Usuário. |
+| 7 | O Sistema exibe uma lista de pacotes de viagem que atendem aos critérios selecionados pelo Usuário. |
+| 8 | O Usuário visualiza os resultados e pode optar por comparar as opções, ver detalhes ou efetuar a compra de um pacote. |
+
+### Fluxos Alternativos para Requisito A.1: Personalização de Filtros e Locais para Viajar.
+
+| Passo | Ação |
+|-|-|
+| 5.1 | O Sistema identifica que um ou mais filtros selecionados pelo Usuário são inválidos ou incompletos. |
+| 5.2 | O Sistema exibe uma mensagem de erro ao Usuário, indicando quais filtros precisam ser corrigidos. |
+| 5.3 | O Usuário corrige os filtros e tenta novamente. |
+| 6.1 | O Sistema não encontra nenhuma oferta que corresponda aos filtros selecionados pelo Usuário. |
+| 6.2 | O Sistema exibe uma mensagem informando que não há pacotes disponíveis para os filtros selecionados e sugere ajustar os filtros. |
+| 6.3 | O Usuário ajusta os filtros de busca e realiza uma nova pesquisa. |
+
+## A.2.
+
+> - Requisito A.2: O sistema de recomendação de viagens permitirá que um Usuário obtenha uma lista de destinos recomendados com base em suas preferências de viagem, desde que os dados de preferência do usuário sejam verificados e processados pelo Algoritmo de Recomendação.
+
+### Caso de uso para Requisito A.2: Sistema de Recomendação de Viagens.
+
 | Campo | Descrição |
 |-|-|
 | Requisitos Relacionados | Requisito A.2 |
@@ -31,6 +58,36 @@
 | Atores Secundários | Sistema TripTrouve |
 | Gatilho | O Usuário acessa a página de recomendações de viagem e solicita uma lista de destinos recomendados. |
 | Casos Incluídos | - O Usuário atualiza suas preferências de viagem (tipo de viagem, atividades preferidas, destinos de interesse, etc.).<br>- O Algoritmo de Recomendação verifica e processa as preferências do Usuário.<br>- O sistema busca no Banco de Dados de Pacotes as ofertas que correspondem às preferências do Usuário.<br>- O sistema exibe a lista de destinos recomendados ao Usuário. |
+
+### Fluxo Principal para Requisito A.2: Sistema de Recomendação de Viagens.
+
+| Passo | Ação |
+|-|-|
+| 1 | O Usuário acessa a plataforma TripTrouve (Web, Android ou iOS) e faz login. |
+| 2 | O Usuário navega até a página de recomendações de viagem. |
+| 3 | O Usuário solicita uma lista de destinos recomendados. |
+| 4 | O Usuário atualiza suas preferências de viagem, se necessário, incluindo tipo de viagem, atividades preferidas, destinos de interesse, etc. |
+| 5 | O Algoritmo de Recomendação verifica e processa as preferências do Usuário utilizando os dados disponíveis. |
+| 6 | O Sistema busca no Banco de Dados de Pacotes as ofertas que correspondem às preferências do Usuário. |
+| 7 | O Sistema exibe uma lista de destinos recomendados ao Usuário, baseando-se nas preferências processadas. |
+| 8 | O Usuário visualiza as recomendações e pode optar por explorar os destinos sugeridos, comparar opções, ver detalhes ou efetuar a compra de um pacote recomendado. |
+
+### Fluxos Alternativos para Requisito A.2: Sistema de Recomendação de Viagens.
+
+| Passo | Ação |
+|-|-|
+| 5.1 | O Algoritmo de Recomendação não consegue processar as preferências do Usuário devido a dados incompletos ou inválidos. |
+| 5.2 | O Sistema exibe uma mensagem ao Usuário solicitando que ele revise e atualize suas preferências de viagem. |
+| 5.3 | O Usuário atualiza suas preferências e tenta novamente obter as recomendações. |
+| 6.1 | O Algoritmo de Recomendação não encontra destinos que correspondam às preferências do Usuário. |
+| 6.2 | O Sistema exibe uma mensagem informando que não há recomendações disponíveis no momento e sugere explorar outras opções ou ajustar as preferências. |
+| 6.3 | O Usuário ajusta as preferências de viagem e solicita novamente as recomendações. |
+
+## A.3.
+
+> - Requisito A.3: O requisito funcional consiste na implementação de um sistema de reservas de hotel online que permita aos usuários realizar reservas de quartos de hotel de forma conveniente e eficiente. Os usuários poderão selecionar as datas de check-in e check-out desejadas, escolher o tipo de quarto e indicar o número de hóspedes para efetuar uma reserva.
+
+### Caso de uso para Requisito A.3: Sistema de Reservas de Hotel.
 
 | Campo | Descrição |
 |-|-|
@@ -44,6 +101,36 @@
 | Gatilho | O Usuário acessa a página de reservas de hotel e inicia o processo de reserva. |
 | Casos Incluídos | - O Usuário seleciona as datas de check-in e check-out.<br>- O Usuário escolhe o tipo de quarto.<br>- O Usuário informa o número de hóspedes.<br>- O Sistema verifica a disponibilidade dos quartos selecionados.<br>- O Sistema confirma a reserva e exibe os detalhes da mesma para o Usuário. |
 
+### Fluxo Principal para Requisito A.3: Sistema de Reservas de Hotel.
+
+| Passo | Ação |
+|-|-|
+| 1 | O Usuário acessa a plataforma TripTrouve (Web, Android ou iOS) e faz login. |
+| 2 | O Usuário navega até a página de reservas de hotel. |
+| 3 | O Usuário seleciona as datas de check-in e check-out. |
+| 4 | O Usuário escolhe o tipo de quarto desejado. |
+| 5 | O Usuário informa o número de hóspedes. |
+| 6 | O Sistema verifica a disponibilidade dos quartos com base nos critérios selecionados. |
+| 7 | O Sistema confirma a reserva e exibe os detalhes da mesma para o Usuário. |
+| 8 | O Usuário finaliza a reserva e recebe uma confirmação da mesma via e-mail ou notificação no aplicativo. |
+
+### Fluxos Alternativos para Requisito A.3: Sistema de Reservas de Hotel.
+
+| Passo | Ação |
+|-|-|
+| 6.1 | O Sistema identifica que não há quartos disponíveis para as datas e critérios selecionados. |
+| 6.2 | O Sistema exibe uma mensagem informando que não há disponibilidade para as datas e critérios selecionados, sugerindo outras datas ou tipos de quarto. |
+| 6.3 | O Usuário ajusta as datas, tipo de quarto ou número de hóspedes e tenta novamente. |
+| 7.1 | O Sistema encontra um erro ao tentar confirmar a reserva (ex: problema de conexão, erro no sistema). |
+| 7.2 | O Sistema exibe uma mensagem de erro ao Usuário, informando que a reserva não pôde ser concluída e sugerindo tentar novamente mais tarde. |
+| 7.3 | O Usuário pode optar por tentar novamente ou salvar a busca para concluir a reserva mais tarde. |
+
+## A.4.
+
+> - Requisito A.4: O Usuário logo quando efetuar o login no site ou aplicativo terá uma série de perguntas básicas para enfim começarmos a recomendar lugares que se adaptam ao gosto do usuário 
+
+### Caso de uso para Requisito A.4: Sistema de Recomendação de Locais.
+
 | Campo | Descrição |
 |-|-|
 | Requisitos Relacionados | Requisito A.4 |
@@ -55,6 +142,32 @@
 | Atores Secundários | Sistema TripTrouve |
 | Gatilho | O Usuário efetua login no site ou aplicativo. |
 | Casos Incluídos | Autenticar Usuário, Responder Perguntas de Preferências, Salvar Respostas, Gerar Recomendações |
+
+### Fluxo Principal para Requisito A.4: Sistema de Recomendação de Locais.
+
+| Passo | Ação |
+|-|-|
+| 1 | O Usuário efetua login no site ou aplicativo. |
+| 2 | O Sistema TripTrouve apresenta uma série de perguntas básicas sobre preferências de viagem ao Usuário. |
+| 3 | O Usuário responde às perguntas apresentadas. |
+| 4 | O Sistema TripTrouve valida as respostas fornecidas pelo Usuário. |
+| 5 | As respostas são salvas no Banco de Dados de Preferências de Usuário. |
+| 6 | O Sistema TripTrouve utiliza as respostas para gerar recomendações personalizadas de lugares. |
+| 7 | As recomendações são apresentadas ao Usuário na página principal. |
+
+### Fluxos Alternativos para Requisito A.4: Sistema de Recomendação de Locais.
+
+| Passo | Ação |
+|-|-|
+| 4.1 | O Sistema TripTrouve detecta que uma ou mais respostas fornecidas pelo Usuário são inválidas ou incompletas. |
+| 4.2 | O Sistema TripTrouve solicita ao Usuário que corrija ou complete as respostas. |
+| 4.3 | O Usuário corrige ou completa as respostas e prossegue para o próximo passo. |
+
+## A.5.
+
+> - Requisito A.5: O sistema permite aos usuários visualizar e gerenciar seus pagamentos e faturas relacionados aos pacotes de viagens adquiridos.
+
+### Caso de uso para Requisito A.5: Gerenciamento de Pagamentos e Faturas.
 
 | Campo | Descrição |
 |-------|-----------|
@@ -68,60 +181,7 @@
 | Gatilho | Usuário acessa o aplicativo de viagens e faz login. |
 | Casos Incluídos | Notificação de pagamento pendente ou vencido: O sistema pode enviar notificações automáticas aos usuários sobre pagamentos pendentes ou vencidos. |
 
-## Fluxo Principal:
-
-### Requisito A.1: Personalização de Filtros e Locais para Viajar.
-
-| Passo | Ação |
-|-|-|
-| 1 | O Usuário acessa a plataforma TripTrouve (Web, Android ou iOS) e faz login. |
-| 2 | O Usuário navega até a página de busca de viagens. |
-| 3 | O Usuário seleciona a opção de personalização de filtros de viagem. |
-| 4 | O Usuário escolhe os filtros desejados, como destino, preço máximo, tipo de viagem, data de viagem, duração da viagem, tipo de acomodação, e atividades incluídas. |
-| 5 | O Sistema valida os critérios selecionados pelo Usuário. |
-| 6 | O Sistema busca no Banco de Dados de Pacotes as ofertas que correspondem aos filtros definidos pelo Usuário. |
-| 7 | O Sistema exibe uma lista de pacotes de viagem que atendem aos critérios selecionados pelo Usuário. |
-| 8 | O Usuário visualiza os resultados e pode optar por comparar as opções, ver detalhes ou efetuar a compra de um pacote. |
-
-### Requisito A.2: Sistema de Recomendação de Viagens.
-
-| Passo | Ação |
-|-|-|
-| 1 | O Usuário acessa a plataforma TripTrouve (Web, Android ou iOS) e faz login. |
-| 2 | O Usuário navega até a página de recomendações de viagem. |
-| 3 | O Usuário solicita uma lista de destinos recomendados. |
-| 4 | O Usuário atualiza suas preferências de viagem, se necessário, incluindo tipo de viagem, atividades preferidas, destinos de interesse, etc. |
-| 5 | O Algoritmo de Recomendação verifica e processa as preferências do Usuário utilizando os dados disponíveis. |
-| 6 | O Sistema busca no Banco de Dados de Pacotes as ofertas que correspondem às preferências do Usuário. |
-| 7 | O Sistema exibe uma lista de destinos recomendados ao Usuário, baseando-se nas preferências processadas. |
-| 8 | O Usuário visualiza as recomendações e pode optar por explorar os destinos sugeridos, comparar opções, ver detalhes ou efetuar a compra de um pacote recomendado. |
-
-### Requisito A.3: Sistema de Reservas de Hotel.
-
-| Passo | Ação |
-|-|-|
-| 1 | O Usuário acessa a plataforma TripTrouve (Web, Android ou iOS) e faz login. |
-| 2 | O Usuário navega até a página de reservas de hotel. |
-| 3 | O Usuário seleciona as datas de check-in e check-out. |
-| 4 | O Usuário escolhe o tipo de quarto desejado. |
-| 5 | O Usuário informa o número de hóspedes. |
-| 6 | O Sistema verifica a disponibilidade dos quartos com base nos critérios selecionados. |
-| 7 | O Sistema confirma a reserva e exibe os detalhes da mesma para o Usuário. |
-| 8 | O Usuário finaliza a reserva e recebe uma confirmação da mesma via e-mail ou notificação no aplicativo. |
-
-### Requisito A.4: Sistema de Recomendação de Locais.
-
-| Passo | Ação |
-|-|-|
-| 1 | O Usuário efetua login no site ou aplicativo. |
-| 2 | O Sistema TripTrouve apresenta uma série de perguntas básicas sobre preferências de viagem ao Usuário. |
-| 3 | O Usuário responde às perguntas apresentadas. |
-| 4 | O Sistema TripTrouve valida as respostas fornecidas pelo Usuário. |
-| 5 | As respostas são salvas no Banco de Dados de Preferências de Usuário. |
-| 6 | O Sistema TripTrouve utiliza as respostas para gerar recomendações personalizadas de lugares. |
-| 7 | As recomendações são apresentadas ao Usuário na página principal. |
-
-### Requisito A.4: Gerenciamento de Pagamentos e Faturas.
+### Fluxo Principal para Requisito A.5: Gerenciamento de Pagamentos e Faturas.
 
 | Passo | Ação |
 |-------|------|
@@ -139,48 +199,7 @@
 
 ## Fluxos Alternativos:
 
-### Fluxos Alternativos para Requisito A.1: Personalização de Filtros e Locais para Viajar.
-
-| Passo | Ação |
-|-|-|
-| 5.1 | O Sistema identifica que um ou mais filtros selecionados pelo Usuário são inválidos ou incompletos. |
-| 5.2 | O Sistema exibe uma mensagem de erro ao Usuário, indicando quais filtros precisam ser corrigidos. |
-| 5.3 | O Usuário corrige os filtros e tenta novamente. |
-| 6.1 | O Sistema não encontra nenhuma oferta que corresponda aos filtros selecionados pelo Usuário. |
-| 6.2 | O Sistema exibe uma mensagem informando que não há pacotes disponíveis para os filtros selecionados e sugere ajustar os filtros. |
-| 6.3 | O Usuário ajusta os filtros de busca e realiza uma nova pesquisa. |
-
-### Fluxos Alternativos para Requisito A.2: Sistema de Recomendação de Viagens.
-
-| Passo | Ação |
-|-|-|
-| 5.1 | O Algoritmo de Recomendação não consegue processar as preferências do Usuário devido a dados incompletos ou inválidos. |
-| 5.2 | O Sistema exibe uma mensagem ao Usuário solicitando que ele revise e atualize suas preferências de viagem. |
-| 5.3 | O Usuário atualiza suas preferências e tenta novamente obter as recomendações. |
-| 6.1 | O Algoritmo de Recomendação não encontra destinos que correspondam às preferências do Usuário. |
-| 6.2 | O Sistema exibe uma mensagem informando que não há recomendações disponíveis no momento e sugere explorar outras opções ou ajustar as preferências. |
-| 6.3 | O Usuário ajusta as preferências de viagem e solicita novamente as recomendações. |
-
-### Fluxos Alternativos para Requisito A.3: Sistema de Reservas de Hotel.
-
-| Passo | Ação |
-|-|-|
-| 6.1 | O Sistema identifica que não há quartos disponíveis para as datas e critérios selecionados. |
-| 6.2 | O Sistema exibe uma mensagem informando que não há disponibilidade para as datas e critérios selecionados, sugerindo outras datas ou tipos de quarto. |
-| 6.3 | O Usuário ajusta as datas, tipo de quarto ou número de hóspedes e tenta novamente. |
-| 7.1 | O Sistema encontra um erro ao tentar confirmar a reserva (ex: problema de conexão, erro no sistema). |
-| 7.2 | O Sistema exibe uma mensagem de erro ao Usuário, informando que a reserva não pôde ser concluída e sugerindo tentar novamente mais tarde. |
-| 7.3 | O Usuário pode optar por tentar novamente ou salvar a busca para concluir a reserva mais tarde. |
-
-### Fluxos Alternativos para Requisito A.4: Sistema de Recomendação de Locais.
-
-| Passo | Ação |
-|-|-|
-| 4.1 | O Sistema TripTrouve detecta que uma ou mais respostas fornecidas pelo Usuário são inválidas ou incompletas. |
-| 4.2 | O Sistema TripTrouve solicita ao Usuário que corrija ou complete as respostas. |
-| 4.3 | O Usuário corrige ou completa as respostas e prossegue para o próximo passo. |
-
-### Fluxos Alternativos para Requisito A.5: Gerenciamento de Pagamentos e Faturas
+### Fluxos Alternativos para Requisito A.5: Gerenciamento de Pagamentos e Faturas.
 
 | Passo | Ação |
 |-------|------|
@@ -191,6 +210,4 @@
 | 7.3 | O usuário corrige as informações de pagamento e tenta novamente. |
 
 ## Diagrama de Casos de Uso UML
-![1000070079](https://github.com/VictorPisani/TripTrouve/assets/162437094/aae216ae-cb8f-4a46-9914-340b9d0449e9)
-
-
+![DiagramaUML drawio (1)](https://github.com/VictorPisani/TripTrouve/assets/162510692/38a1d180-ec67-4780-ad00-ea988d42af96)
